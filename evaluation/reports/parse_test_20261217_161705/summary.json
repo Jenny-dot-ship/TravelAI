@@ -1,0 +1,23 @@
+{
+  "total_cases": 5,
+  "passed_cases": 5,
+  "failed_cases": 0,
+  "overall_pass_rate": 100.0,
+  "http_success_rate": 100.0,
+  "parse_field_accuracy": 100.0,
+  "parse_field_count": 33,
+  "tool_selection_rate": null,
+  "tool_execution_rate": null,
+  "tool_call_count": 0,
+  "planner_status_match_rate": null,
+  "normal_plan_completion_rate": null,
+  "budget_pass_rate": null,
+  "time_pass_rate": null,
+  "daily_count_pass_rate": null,
+  "cost_calculation_pass_rate": null,
+  "average_retry_count": null,
+  "average_duration_ms": 7866.57,
+  "p95_duration_ms": 10668.34,
+  "planner_average_duration_ms": null,
+  "planner_p95_duration_ms": null
+}

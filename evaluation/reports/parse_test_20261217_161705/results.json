@@ -1,0 +1,463 @@
+[
+  {
+    "id": "P001",
+    "type": "parse",
+    "category": "正常需求解析",
+    "message": "我和女朋友计划2027年5月10日去成都旅游4天3晚，两个人总预算4000元，不包含往返大交通，喜欢美食和摄影，每天上午9点以后出发。",
+    "expected": {
+      "is_complete": true,
+      "destination": "成都",
+      "start_date": "2027-05-10",
+      "days": 4,
+      "travelers": 2,
+      "budget": 4000,
+      "budget_type": "total",
+      "include_transport": false,
+      "daily_start_time": "09:00"
+    },
+    "http_success": true,
+    "http_status": 200,
+    "response": {
+      "is_complete": true,
+      "requirements": {
+        "destination": "成都",
+        "departure_city": null,
+        "start_date": "2027-05-10",
+        "end_date": "2027-05-13",
+        "days": 4,
+        "travelers": 2,
+        "budget": 4000.0,
+        "budget_type": "total",
+        "include_transport": false,
+        "preferences": [
+          "美食",
+          "摄影"
+        ],
+        "travel_type": null,
+        "pace": null,
+        "daily_start_time": "09:00",
+        "special_requirements": []
+      },
+      "missing_fields": [],
+      "follow_up_questions": [],
+      "total_budget": 4000.0
+    },
+    "error": null,
+    "metrics": {
+      "passed": true,
+      "field_count": 9,
+      "correct_fields": 9,
+      "field_results": [
+        {
+          "field": "is_complete",
+          "expected": true,
+          "actual": true,
+          "correct": true
+        },
+        {
+          "field": "destination",
+          "expected": "成都",
+          "actual": "成都",
+          "correct": true
+        },
+        {
+          "field": "start_date",
+          "expected": "2027-05-10",
+          "actual": "2027-05-10",
+          "correct": true
+        },
+        {
+          "field": "days",
+          "expected": 4,
+          "actual": 4,
+          "correct": true
+        },
+        {
+          "field": "travelers",
+          "expected": 2,
+          "actual": 2,
+          "correct": true
+        },
+        {
+          "field": "budget",
+          "expected": 4000,
+          "actual": 4000.0,
+          "correct": true
+        },
+        {
+          "field": "budget_type",
+          "expected": "total",
+          "actual": "total",
+          "correct": true
+        },
+        {
+          "field": "include_transport",
+          "expected": false,
+          "actual": false,
+          "correct": true
+        },
+        {
+          "field": "daily_start_time",
+          "expected": "09:00",
+          "actual": "09:00",
+          "correct": true
+        }
+      ]
+    },
+    "duration_ms": 7784.96
+  },
+  {
+    "id": "P002",
+    "type": "parse",
+    "category": "人均预算解析",
+    "message": "我们一家三口计划2027年7月15日从石家庄出发去北京玩5天，每人预算3000元，包含往返高铁费用，喜欢历史文化和博物馆。",
+    "expected": {
+      "is_complete": true,
+      "destination": "北京",
+      "departure_city": "石家庄",
+      "days": 5,
+      "travelers": 3,
+      "budget": 3000,
+      "budget_type": "per_person",
+      "include_transport": true,
+      "total_budget": 9000
+    },
+    "http_success": true,
+    "http_status": 200,
+    "response": {
+      "is_complete": true,
+      "requirements": {
+        "destination": "北京",
+        "departure_city": "石家庄",
+        "start_date": "2027-07-15",
+        "end_date": "2027-07-19",
+        "days": 5,
+        "travelers": 3,
+        "budget": 3000.0,
+        "budget_type": "per_person",
+        "include_transport": true,
+        "preferences": [
+          "历史文化",
+          "博物馆"
+        ],
+        "travel_type": null,
+        "pace": null,
+        "daily_start_time": null,
+        "special_requirements": []
+      },
+      "missing_fields": [],
+      "follow_up_questions": [],
+      "total_budget": 9000.0
+    },
+    "error": null,
+    "metrics": {
+      "passed": true,
+      "field_count": 9,
+      "correct_fields": 9,
+      "field_results": [
+        {
+          "field": "is_complete",
+          "expected": true,
+          "actual": true,
+          "correct": true
+        },
+        {
+          "field": "destination",
+          "expected": "北京",
+          "actual": "北京",
+          "correct": true
+        },
+        {
+          "field": "departure_city",
+          "expected": "石家庄",
+          "actual": "石家庄",
+          "correct": true
+        },
+        {
+          "field": "days",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "travelers",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "budget",
+          "expected": 3000,
+          "actual": 3000.0,
+          "correct": true
+        },
+        {
+          "field": "budget_type",
+          "expected": "per_person",
+          "actual": "per_person",
+          "correct": true
+        },
+        {
+          "field": "include_transport",
+          "expected": true,
+          "actual": true,
+          "correct": true
+        },
+        {
+          "field": "total_budget",
+          "expected": 9000,
+          "actual": 9000.0,
+          "correct": true
+        }
+      ]
+    },
+    "duration_ms": 5628.0
+  },
+  {
+    "id": "P003",
+    "type": "parse",
+    "category": "老人旅行需求",
+    "message": "我和父母计划2027年6月1日去杭州旅行3天，总预算6000元，不包含往返交通，不能爬山，不能长时间步行，每天上午10点以后出发。",
+    "expected": {
+      "is_complete": true,
+      "destination": "杭州",
+      "days": 3,
+      "travelers": 3,
+      "budget": 6000,
+      "include_transport": false,
+      "daily_start_time": "10:00"
+    },
+    "http_success": true,
+    "http_status": 200,
+    "response": {
+      "is_complete": true,
+      "requirements": {
+        "destination": "杭州",
+        "departure_city": null,
+        "start_date": "2027-06-01",
+        "end_date": "2027-06-03",
+        "days": 3,
+        "travelers": 3,
+        "budget": 6000.0,
+        "budget_type": "total",
+        "include_transport": false,
+        "preferences": [],
+        "travel_type": null,
+        "pace": null,
+        "daily_start_time": "10:00",
+        "special_requirements": [
+          "不能爬山",
+          "不能长时间步行"
+        ]
+      },
+      "missing_fields": [],
+      "follow_up_questions": [],
+      "total_budget": 6000.0
+    },
+    "error": null,
+    "metrics": {
+      "passed": true,
+      "field_count": 7,
+      "correct_fields": 7,
+      "field_results": [
+        {
+          "field": "is_complete",
+          "expected": true,
+          "actual": true,
+          "correct": true
+        },
+        {
+          "field": "destination",
+          "expected": "杭州",
+          "actual": "杭州",
+          "correct": true
+        },
+        {
+          "field": "days",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "travelers",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "budget",
+          "expected": 6000,
+          "actual": 6000.0,
+          "correct": true
+        },
+        {
+          "field": "include_transport",
+          "expected": false,
+          "actual": false,
+          "correct": true
+        },
+        {
+          "field": "daily_start_time",
+          "expected": "10:00",
+          "actual": "10:00",
+          "correct": true
+        }
+      ]
+    },
+    "duration_ms": 8520.82
+  },
+  {
+    "id": "P004",
+    "type": "parse",
+    "category": "信息缺失",
+    "message": "我想去云南旅游。",
+    "expected": {
+      "is_complete": false,
+      "destination": "云南"
+    },
+    "http_success": true,
+    "http_status": 200,
+    "response": {
+      "is_complete": false,
+      "requirements": {
+        "destination": "云南",
+        "departure_city": null,
+        "start_date": null,
+        "end_date": null,
+        "days": null,
+        "travelers": null,
+        "budget": null,
+        "budget_type": null,
+        "include_transport": null,
+        "preferences": [],
+        "travel_type": null,
+        "pace": null,
+        "daily_start_time": null,
+        "special_requirements": []
+      },
+      "missing_fields": [
+        "start_date",
+        "days",
+        "travelers",
+        "budget",
+        "budget_type",
+        "include_transport"
+      ],
+      "follow_up_questions": [
+        "您计划哪一天出发？",
+        "您计划游玩多少天？",
+        "请问一共有几个人出行？",
+        "您的旅行预算是多少元？",
+        "您提供的预算是所有人的总预算还是人均预算？",
+        "预算是否包含往返机票或高铁等大交通费用？"
+      ],
+      "total_budget": null
+    },
+    "error": null,
+    "metrics": {
+      "passed": true,
+      "field_count": 2,
+      "correct_fields": 2,
+      "field_results": [
+        {
+          "field": "is_complete",
+          "expected": false,
+          "actual": false,
+          "correct": true
+        },
+        {
+          "field": "destination",
+          "expected": "云南",
+          "actual": "云南",
+          "correct": true
+        }
+      ]
+    },
+    "duration_ms": 6730.73
+  },
+  {
+    "id": "P005",
+    "type": "parse",
+    "category": "独自旅行",
+    "message": "我一个人计划2027年4月10日去深圳玩2天1晚，总预算1500元，不包含往返交通，喜欢海边风景。",
+    "expected": {
+      "is_complete": true,
+      "destination": "深圳",
+      "days": 2,
+      "travelers": 1,
+      "budget": 1500,
+      "include_transport": false
+    },
+    "http_success": true,
+    "http_status": 200,
+    "response": {
+      "is_complete": true,
+      "requirements": {
+        "destination": "深圳",
+        "departure_city": null,
+        "start_date": "2027-04-10",
+        "end_date": "2027-04-11",
+        "days": 2,
+        "travelers": 1,
+        "budget": 1500.0,
+        "budget_type": "total",
+        "include_transport": false,
+        "preferences": [
+          "海边风景"
+        ],
+        "travel_type": null,
+        "pace": null,
+        "daily_start_time": null,
+        "special_requirements": []
+      },
+      "missing_fields": [],
+      "follow_up_questions": [],
+      "total_budget": 1500.0
+    },
+    "error": null,
+    "metrics": {
+      "passed": true,
+      "field_count": 6,
+      "correct_fields": 6,
+      "field_results": [
+        {
+          "field": "is_complete",
+          "expected": true,
+          "actual": true,
+          "correct": true
+        },
+        {
+          "field": "destination",
+          "expected": "深圳",
+          "actual": "深圳",
+          "correct": true
+        },
+        {
+          "field": "days",
+          "expected": 2,
+          "actual": 2,
+          "correct": true
+        },
+        {
+          "field": "travelers",
+          "expected": 1,
+          "actual": 1,
+          "correct": true
+        },
+        {
+          "field": "budget",
+          "expected": 1500,
+          "actual": 1500.0,
+          "correct": true
+        },
+        {
+          "field": "include_transport",
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      ]
+    },
+    "duration_ms": 10668.34
+  }
+]

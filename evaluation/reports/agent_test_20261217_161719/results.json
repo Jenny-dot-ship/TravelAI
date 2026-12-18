@@ -1,0 +1,363 @@
+[
+  {
+    "id": "A001",
+    "type": "agent",
+    "category": "天气工具调用",
+    "message": "帮我查询成都市今天的天气。",
+    "expected": {
+      "tools": [
+        "get_weather"
+      ]
+    },
+    "http_success": true,
+    "http_status": 200,
+    "response": {
+      "user_id": 1,
+      "question": "帮我查询成都市今天的天气。",
+      "answer": "成都市今天的天气是阴，气温为6.0℃，湿度为74.0%，风向为东北，风力为≤3。",
+      "status": "completed",
+      "tool_call_count": 1,
+      "model_call_count": 2,
+      "total_duration_ms": 5944.62,
+      "tools_used": [
+        "get_weather"
+      ],
+      "trace": [
+        {
+          "step": 1,
+          "tool_name": "get_weather",
+          "tool_args": {
+            "city": "成都",
+            "weather_type": "base"
+          },
+          "status": "success",
+          "duration_ms": 443.56,
+          "result": {
+            "city": "成都市",
+            "province": "四川",
+            "adcode": "510100",
+            "weather_type": "实时天气",
+            "weather": "阴",
+            "temperature": 6.0,
+            "humidity": 74.0,
+            "wind_direction": "东北",
+            "wind_power": "≤3",
+            "report_time": "2026-12-17 16:03:08"
+          },
+          "error": null
+        }
+      ]
+    },
+    "error": null,
+    "metrics": {
+      "passed": true,
+      "expected_tools": [
+        "get_weather"
+      ],
+      "actual_tools": [
+        "get_weather"
+      ],
+      "missing_tools": [],
+      "tool_selection_passed": true,
+      "tool_execution_passed": true,
+      "tool_calls": 1,
+      "successful_tool_calls": 1
+    },
+    "duration_ms": 5978.75
+  },
+  {
+    "id": "A002",
+    "type": "agent",
+    "category": "景点工具调用",
+    "message": "帮我搜索杭州有哪些值得去的旅游景点，请调用景点搜索工具。",
+    "expected": {
+      "tools": [
+        "search_attractions"
+      ]
+    },
+    "http_success": true,
+    "http_status": 200,
+    "response": {
+      "user_id": 1,
+      "question": "帮我搜索杭州有哪些值得去的旅游景点，请调用景点搜索工具。",
+      "answer": "杭州有许多值得去的旅游景点，以下是一些推荐：\n\n1. 钱江世纪公园：位于杭州市萧山区观澜路1号，是一个风景秀丽的公园，非常适合散步和休闲。\n\n2. 清河坊历史文化特色街区：位于杭州市上城区河坊街180号，是一个集历史文化、购物和美食于一体的街区。\n\n3. 五柳巷历史街区：位于杭州市上城区小营街道斗富二桥西河下9号附近，是一个充满历史气息的街区。\n\n4. 湖滨步行街：位于杭州市上城区凤起路539-4号，是一条购物和休闲的步行街。\n\n5. 胡雪岩旧居：位于杭州市上城区元宝街18号，是一座纪念馆，展示了胡雪岩的历史和文化。\n\n这些景点都有较高的评分，是杭州旅游的热门选择。",
+      "status": "completed",
+      "tool_call_count": 1,
+      "model_call_count": 2,
+      "total_duration_ms": 10140.05,
+      "tools_used": [
+        "search_attractions"
+      ],
+      "trace": [
+        {
+          "step": 1,
+          "tool_name": "search_attractions",
+          "tool_args": {
+            "city": "杭州",
+            "keywords": "旅游景点",
+            "limit": 5
+          },
+          "status": "success",
+          "duration_ms": 643.93,
+          "result": {
+            "city": "杭州",
+            "keywords": "旅游景点",
+            "page": 1,
+            "page_size": 5,
+            "count": 5,
+            "pois": [
+              {
+                "poi_id": "B0FFHJTKKP",
+                "name": "钱江世纪公园",
+                "type": "风景名胜;公园广场;公园",
+                "address": "观澜路1号",
+                "city": "杭州市",
+                "district": "萧山区",
+                "location": "120.237194,30.244685",
+                "longitude": 120.237194,
+                "latitude": 30.244685,
+                "rating": 4.7,
+                "cost": null,
+                "tel": null
+              },
+              {
+                "poi_id": "B023B07SJZ",
+                "name": "清河坊历史文化特色街区",
+                "type": "风景名胜;风景名胜;国家级景点",
+                "address": "河坊街180号",
+                "city": "杭州市",
+                "district": "上城区",
+                "location": "120.169899,30.239827",
+                "longitude": 120.169899,
+                "latitude": 30.239827,
+                "rating": 4.7,
+                "cost": null,
+                "tel": "0571-87822494;12301"
+              },
+              {
+                "poi_id": "B0FFFA3PD5",
+                "name": "五柳巷历史街区",
+                "type": "风景名胜;风景名胜;风景名胜",
+                "address": "小营街道斗富二桥西河下9号附近",
+                "city": "杭州市",
+                "district": "上城区",
+                "location": "120.176615,30.242162",
+                "longitude": 120.176615,
+                "latitude": 30.242162,
+                "rating": 4.6,
+                "cost": null,
+                "tel": null
+              },
+              {
+                "poi_id": "B0FFL9RQ5O",
+                "name": "湖滨步行街",
+                "type": "购物服务;特色商业街;步行街",
+                "address": "凤起路539-4号(龙翔桥地铁站C口步行120米)",
+                "city": "杭州市",
+                "district": "上城区",
+                "location": "120.162923,30.254158",
+                "longitude": 120.162923,
+                "latitude": 30.254158,
+                "rating": 4.7,
+                "cost": null,
+                "tel": "0571-88161688"
+              },
+              {
+                "poi_id": "B023B0284D",
+                "name": "胡雪岩旧居",
+                "type": "风景名胜;风景名胜;纪念馆",
+                "address": "元宝街18号",
+                "city": "杭州市",
+                "district": "上城区",
+                "location": "120.172906,30.237273",
+                "longitude": 120.172906,
+                "latitude": 30.237273,
+                "rating": 4.6,
+                "cost": null,
+                "tel": "0571-86821131"
+              }
+            ]
+          },
+          "error": null
+        }
+      ]
+    },
+    "error": null,
+    "metrics": {
+      "passed": true,
+      "expected_tools": [
+        "search_attractions"
+      ],
+      "actual_tools": [
+        "search_attractions"
+      ],
+      "missing_tools": [],
+      "tool_selection_passed": true,
+      "tool_execution_passed": true,
+      "tool_calls": 1,
+      "successful_tool_calls": 1
+    },
+    "duration_ms": 10145.87
+  },
+  {
+    "id": "A003",
+    "type": "agent",
+    "category": "多工具协同",
+    "message": "帮我查询北京今天的天气，然后搜索北京值得游览的旅游景点。",
+    "expected": {
+      "tools": [
+        "get_weather",
+        "search_attractions"
+      ]
+    },
+    "http_success": true,
+    "http_status": 200,
+    "response": {
+      "user_id": 1,
+      "question": "帮我查询北京今天的天气，然后搜索北京值得游览的旅游景点。",
+      "answer": "北京今天的天气是晴，气温为3℃，湿度为31%。以下是北京值得游览的旅游景点：\n\n1. 天安门：位于长安街北侧，是北京市的标志性建筑之一。\n2. 天安门广场：位于东长安街，是北京市的著名景点之一，也是红色景区和公园广场。\n3. 故宫博物院：位于景山前街4号，是北京市的著名景点之一，也是世界遗产和博物馆。\n4. 天坛公园：位于天坛东里甲1号，是北京市的著名景点之一，也是公园广场。\n5. 中国国家博物馆：位于东长安街16号天安门广场东侧，是北京市的著名景点之一，也是博物馆。",
+      "status": "completed",
+      "tool_call_count": 2,
+      "model_call_count": 3,
+      "total_duration_ms": 15363.02,
+      "tools_used": [
+        "get_weather",
+        "search_attractions"
+      ],
+      "trace": [
+        {
+          "step": 1,
+          "tool_name": "get_weather",
+          "tool_args": {
+            "city": "北京",
+            "weather_type": "base"
+          },
+          "status": "success",
+          "duration_ms": 1223.76,
+          "result": {
+            "city": "北京市",
+            "province": "北京",
+            "adcode": "110000",
+            "weather_type": "实时天气",
+            "weather": "晴",
+            "temperature": 3.0,
+            "humidity": 31.0,
+            "wind_direction": "西北",
+            "wind_power": "5",
+            "report_time": "2026-12-17 16:04:15"
+          },
+          "error": null
+        },
+        {
+          "step": 2,
+          "tool_name": "search_attractions",
+          "tool_args": {
+            "city": "北京",
+            "keywords": "旅游景点",
+            "limit": 5
+          },
+          "status": "success",
+          "duration_ms": 642.83,
+          "result": {
+            "city": "北京",
+            "keywords": "旅游景点",
+            "page": 1,
+            "page_size": 5,
+            "count": 5,
+            "pois": [
+              {
+                "poi_id": "B000A60DA1",
+                "name": "天安门",
+                "type": "风景名胜;风景名胜;国家级景点",
+                "address": "长安街北侧",
+                "city": "北京市",
+                "district": "东城区",
+                "location": "116.397463,39.909187",
+                "longitude": 116.397463,
+                "latitude": 39.909187,
+                "rating": null,
+                "cost": null,
+                "tel": null
+              },
+              {
+                "poi_id": "B000A83C1S",
+                "name": "天安门广场",
+                "type": "风景名胜;风景名胜;红色景区|风景名胜;公园广场;城市广场",
+                "address": "东长安街",
+                "city": "北京市",
+                "district": "东城区",
+                "location": "116.397755,39.903182",
+                "longitude": 116.397755,
+                "latitude": 39.903182,
+                "rating": 4.9,
+                "cost": null,
+                "tel": "010-63095745"
+              },
+              {
+                "poi_id": "B000A8UIN8",
+                "name": "故宫博物院",
+                "type": "风景名胜;风景名胜;世界遗产|科教文化服务;博物馆;博物馆",
+                "address": "景山前街4号",
+                "city": "北京市",
+                "district": "东城区",
+                "location": "116.397029,39.917839",
+                "longitude": 116.397029,
+                "latitude": 39.917839,
+                "rating": 4.9,
+                "cost": null,
+                "tel": "4009501925"
+              },
+              {
+                "poi_id": "B000A81CB2",
+                "name": "天坛公园",
+                "type": "风景名胜;公园广场;公园",
+                "address": "天坛东里甲1号",
+                "city": "北京市",
+                "district": "东城区",
+                "location": "116.410829,39.881913",
+                "longitude": 116.410829,
+                "latitude": 39.881913,
+                "rating": 4.9,
+                "cost": null,
+                "tel": null
+              },
+              {
+                "poi_id": "B000A83U0P",
+                "name": "中国国家博物馆",
+                "type": "科教文化服务;博物馆;博物馆",
+                "address": "东长安街16号天安门广场东侧",
+                "city": "北京市",
+                "district": "东城区",
+                "location": "116.401304,39.905374",
+                "longitude": 116.401304,
+                "latitude": 39.905374,
+                "rating": 4.9,
+                "cost": null,
+                "tel": "010-65116400"
+              }
+            ]
+          },
+          "error": null
+        }
+      ]
+    },
+    "error": null,
+    "metrics": {
+      "passed": true,
+      "expected_tools": [
+        "get_weather",
+        "search_attractions"
+      ],
+      "actual_tools": [
+        "get_weather",
+        "search_attractions"
+      ],
+      "missing_tools": [],
+      "tool_selection_passed": true,
+      "tool_execution_passed": true,
+      "tool_calls": 2,
+      "successful_tool_calls": 2
+    },
+    "duration_ms": 15369.19
+  }
+]

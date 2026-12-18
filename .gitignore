@@ -1,0 +1,90 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.idea/
+data/qdrant/
+node_modules/
+data/checkpoints/
+.env.local
+.env.*.local
+
+# Environment
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+
+# Local Data
+/data/
+uploads/
+qdrant_storage/
+chroma_db/
+vector_store/
+faiss_index/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.rdb
+
+# Model Weights
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.faiss
+*.pkl
+
+# Credentials
+*.pem
+*.key
+*.pfx
+
+# Frontend
+node_modules/
+dist/
+build/
+.next/
+
+# Logs
+logs/
+*.log
+
+# Backup
+backup/
+backups/
+*.bak
+*.zip
+
+# System
+.DS_Store
+Thumbs.db
+
+# BGE-M3 Embedding Model
+/app/models/bge-m3/
+*.onnx_data
+*.onnx
+*.safetensors
+*.bin
+*.pt
+*.pth
+

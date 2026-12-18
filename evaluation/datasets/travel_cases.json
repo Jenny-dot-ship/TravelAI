@@ -1,0 +1,156 @@
+[
+  {
+    "id": "P001",
+    "type": "parse",
+    "category": "正常需求解析",
+    "message": "我和女朋友计划2027年5月10日去成都旅游4天3晚，两个人总预算4000元，不包含往返大交通，喜欢美食和摄影，每天上午9点以后出发。",
+    "expected": {
+      "is_complete": true,
+      "destination": "成都",
+      "start_date": "2027-05-10",
+      "days": 4,
+      "travelers": 2,
+      "budget": 4000,
+      "budget_type": "total",
+      "include_transport": false,
+      "daily_start_time": "09:00"
+    }
+  },
+  {
+    "id": "P002",
+    "type": "parse",
+    "category": "人均预算解析",
+    "message": "我们一家三口计划2027年7月15日从石家庄出发去北京玩5天，每人预算3000元，包含往返高铁费用，喜欢历史文化和博物馆。",
+    "expected": {
+      "is_complete": true,
+      "destination": "北京",
+      "departure_city": "石家庄",
+      "days": 5,
+      "travelers": 3,
+      "budget": 3000,
+      "budget_type": "per_person",
+      "include_transport": true,
+      "total_budget": 9000
+    }
+  },
+  {
+    "id": "P003",
+    "type": "parse",
+    "category": "老人旅行需求",
+    "message": "我和父母计划2027年6月1日去杭州旅行3天，总预算6000元，不包含往返交通，不能爬山，不能长时间步行，每天上午10点以后出发。",
+    "expected": {
+      "is_complete": true,
+      "destination": "杭州",
+      "days": 3,
+      "travelers": 3,
+      "budget": 6000,
+      "include_transport": false,
+      "daily_start_time": "10:00"
+    }
+  },
+  {
+    "id": "P004",
+    "type": "parse",
+    "category": "信息缺失",
+    "message": "我想去云南旅游。",
+    "expected": {
+      "is_complete": false,
+      "destination": "云南"
+    }
+  },
+  {
+    "id": "P005",
+    "type": "parse",
+    "category": "独自旅行",
+    "message": "我一个人计划2027年4月10日去深圳玩2天1晚，总预算1500元，不包含往返交通，喜欢海边风景。",
+    "expected": {
+      "is_complete": true,
+      "destination": "深圳",
+      "days": 2,
+      "travelers": 1,
+      "budget": 1500,
+      "include_transport": false
+    }
+  },
+  {
+    "id": "A001",
+    "type": "agent",
+    "category": "天气工具调用",
+    "message": "帮我查询成都市今天的天气。",
+    "expected": {
+      "tools": ["get_weather"]
+    }
+  },
+  {
+    "id": "A002",
+    "type": "agent",
+    "category": "景点工具调用",
+    "message": "帮我搜索杭州有哪些值得去的旅游景点，请调用景点搜索工具。",
+    "expected": {
+      "tools": ["search_attractions"]
+    }
+  },
+  {
+    "id": "A003",
+    "type": "agent",
+    "category": "多工具协同",
+    "message": "帮我查询北京今天的天气，然后搜索北京值得游览的旅游景点。",
+    "expected": {
+      "tools": [
+        "get_weather",
+        "search_attractions"
+      ]
+    }
+  },
+  {
+    "id": "G001",
+    "type": "planner",
+    "category": "正常旅行规划",
+    "message": "我和女朋友计划2027年5月10日去成都旅游3天2晚，两个人总预算6000元，不包含往返大交通，喜欢美食、摄影和历史文化，每天上午9点以后出发，希望每天安排两个主要景点。",
+    "expected": {
+      "status": "completed",
+      "destination": "成都",
+      "days": 3,
+      "travelers": 2,
+      "total_budget": 6000,
+      "daily_start_time": "09:00",
+      "daily_attractions": 2
+    }
+  },
+  {
+    "id": "G002",
+    "type": "planner",
+    "category": "低预算冲突",
+    "message": "我和女朋友计划2027年5月10日去成都玩4天3晚，两个人总预算只有100元，不包含往返交通，要求每晚入住舒适酒店，每天正常吃三餐。",
+    "expected": {
+      "status": "constraints_unmet",
+      "destination": "成都",
+      "days": 4,
+      "travelers": 2,
+      "total_budget": 100
+    }
+  },
+  {
+    "id": "G003",
+    "type": "planner",
+    "category": "信息不完整",
+    "message": "我想去云南旅游。",
+    "expected": {
+      "status": "need_clarification"
+    }
+  },
+  {
+    "id": "G004",
+    "type": "planner",
+    "category": "独自休闲旅行",
+    "message": "我一个人计划2027年4月10日去深圳旅游2天1晚，总预算3000元，不包含往返交通，喜欢城市景观和海边风景，每天上午10点以后出发。",
+    "expected": {
+      "status": "completed",
+      "destination": "深圳",
+      "days": 2,
+      "travelers": 1,
+      "total_budget": 3000,
+      "daily_start_time": "10:00"
+    }
+  }
+]

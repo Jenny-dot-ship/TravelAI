@@ -1,0 +1,130 @@
+:root {
+  --primary: #087f73;
+  --primary-dark: #065f57;
+  --background: #f4f7f8;
+  --text: #172b35;
+  --muted: #6b7c86;
+  --border: #e4eaed;
+
+  --el-color-primary: #087f73;
+  --el-color-primary-light-3: #45a79d;
+  --el-color-primary-light-5: #78c1b9;
+  --el-color-primary-light-7: #afe0da;
+  --el-color-primary-light-9: #eaf7f5;
+  --el-color-primary-dark-2: #065f57;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+
+  font-family:
+    "Microsoft YaHei",
+    "PingFang SC",
+    Arial,
+    sans-serif;
+
+  background: var(--background);
+  color: var(--text);
+
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+textarea,
+input {
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+.page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+.page-heading {
+  margin-bottom: 26px;
+}
+
+.page-heading h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.page-heading p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.panel {
+  background: white;
+
+  border: 1px solid var(--border);
+
+  border-radius: 18px;
+
+  padding: 24px;
+
+  margin-bottom: 22px;
+
+  box-shadow: 0 4px 16px rgba(20, 55, 65, 0.03);
+}
+
+.panel-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.el-button {
+  border-radius: 9px;
+}
+
+.el-textarea__inner {
+  border-radius: 12px;
+  padding: 15px;
+  line-height: 1.8;
+}
+
+.el-input__wrapper {
+  border-radius: 9px;
+}
+
+.el-alert {
+  margin-bottom: 16px;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 16px;
+  }
+
+  .panel {
+    padding: 16px;
+  }
+
+  .page-heading h1 {
+    font-size: 23px;
+  }
+}

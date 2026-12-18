@@ -1,0 +1,1908 @@
+[
+  {
+    "id": "G001",
+    "type": "planner",
+    "category": "正常旅行规划",
+    "message": "我和女朋友计划2027年5月10日去成都旅游3天2晚，两个人总预算6000元，不包含往返大交通，喜欢美食、摄影和历史文化，每天上午9点以后出发，希望每天安排两个主要景点。",
+    "expected": {
+      "status": "completed",
+      "destination": "成都",
+      "days": 3,
+      "travelers": 2,
+      "total_budget": 6000,
+      "daily_start_time": "09:00",
+      "daily_attractions": 2
+    },
+    "http_success": true,
+    "http_status": 200,
+    "response": {
+      "status": "completed",
+      "user_id": 1,
+      "requirement_id": 17,
+      "plan_id": 13,
+      "message": "旅行方案草案生成并保存成功",
+      "requirements": {
+        "destination": "成都",
+        "departure_city": null,
+        "start_date": "2027-05-10",
+        "end_date": "2027-05-12",
+        "days": 3,
+        "travelers": 2,
+        "budget": 6000.0,
+        "budget_type": "total",
+        "include_transport": false,
+        "preferences": [
+          "美食",
+          "摄影",
+          "历史文化"
+        ],
+        "travel_type": null,
+        "pace": null,
+        "daily_start_time": "09:00",
+        "special_requirements": []
+      },
+      "follow_up_questions": [],
+      "plan": {
+        "title": "成都3日旅行计划",
+        "destination": "成都",
+        "start_date": "2027-05-10",
+        "end_date": "2027-05-12",
+        "days": 3,
+        "travelers": 2,
+        "overview": "成都之旅，感受美食、摄影与历史文化的魅力。",
+        "selection_reason": "Selected these attractions based on the user's interest in food, photography, and history and culture. These locations offer a mix of scenic views, parks, and cultural landmarks suitable for a 3-day trip. The selection also considers the user's budget and the preference for moderate activity levels.",
+        "daily_plans": [
+          {
+            "day": 1,
+            "date": "2027-05-10",
+            "theme": "美食与摄影",
+            "activities": [
+              {
+                "start_time": "09:00",
+                "end_time": "11:00",
+                "poi_id": "B0FFHUHA9B",
+                "description": "感受成都古典与现代交融的公园风貌。",
+                "transport": "从住宿地出发，待确认住宿位置",
+                "estimated_cost": 100.0,
+                "name": "交子公园",
+                "address": "天府大道北段",
+                "location": "104.072828,30.582568",
+                "longitude": 104.072828,
+                "latitude": 30.582568,
+                "district": "武侯区",
+                "rating": 4.7
+              },
+              {
+                "start_time": "12:23",
+                "end_time": "14:23",
+                "poi_id": "B0K2D9EUZC",
+                "description": "打卡成都地标性建筑，记录美丽瞬间。",
+                "transport": "驾车，约8分钟",
+                "estimated_cost": 50.0,
+                "name": "双子塔夜景打卡点",
+                "address": "交子大道与益州大道北段交叉口东40米",
+                "location": "104.060512,30.582369",
+                "longitude": 104.060512,
+                "latitude": 30.582369,
+                "district": "武侯区",
+                "rating": 4.7
+              }
+            ],
+            "meal_suggestion": "女儿食堂(文化街)",
+            "hotel_suggestion": "成都乐浮青年旅舍Nova Traveller's Lodge(Chengdu Nova Youth Hostel)",
+            "meal_cost": 200.0,
+            "hotel_cost": 300.0,
+            "local_transport_cost": 100.0,
+            "daily_estimated_cost": 750.0,
+            "routes": [
+              {
+                "from_poi_id": "B0FFHUHA9B",
+                "to_poi_id": "B0K2D9EUZC",
+                "from_name": "交子公园",
+                "to_name": "双子塔夜景打卡点",
+                "mode": "driving",
+                "transport_type": "驾车",
+                "distance_m": 2073.0,
+                "distance_km": 2.07,
+                "duration_minutes": 8,
+                "verified": true
+              }
+            ],
+            "route_summary": {
+              "original_straight_distance_km": 1.18,
+              "optimized_straight_distance_km": 1.18,
+              "actual_distance_km": 2.07,
+              "walking_distance_m": 0.0,
+              "travel_minutes": 8,
+              "route_count": 1,
+              "all_routes_verified": true,
+              "end_time": "14:23"
+            },
+            "route_warnings": []
+          },
+          {
+            "day": 2,
+            "date": "2027-05-11",
+            "theme": "历史文化与摄影",
+            "activities": [
+              {
+                "start_time": "09:00",
+                "end_time": "11:00",
+                "poi_id": "B001C937OI",
+                "description": "漫步水街，感受古韵与现代的完美结合。",
+                "transport": "从住宿地出发，待确认住宿位置",
+                "estimated_cost": 80.0,
+                "name": "铁像寺水街",
+                "address": "铁像寺路88号",
+                "location": "104.050038,30.557844",
+                "longitude": 104.050038,
+                "latitude": 30.557844,
+                "district": "武侯区",
+                "rating": 4.7
+              },
+              {
+                "start_time": "12:28",
+                "end_time": "14:28",
+                "poi_id": "B0FFI3DJZT",
+                "description": "在生态公园中漫步，享受自然之美。",
+                "transport": "驾车，约13分钟",
+                "estimated_cost": 60.0,
+                "name": "桂溪生态公园西区",
+                "address": "天府一街桂溪生态公园(西侧)",
+                "location": "104.062735,30.562903",
+                "longitude": 104.062735,
+                "latitude": 30.562903,
+                "district": "武侯区",
+                "rating": 4.5
+              }
+            ],
+            "meal_suggestion": "古堰张醪糟(江安路店)",
+            "hotel_suggestion": "POSHPACKER拖板鞋青年旅舍旅行民宿(成都太古里春熙路地铁站店)",
+            "meal_cost": 180.0,
+            "hotel_cost": 350.0,
+            "local_transport_cost": 120.0,
+            "daily_estimated_cost": 790.0,
+            "routes": [
+              {
+                "from_poi_id": "B001C937OI",
+                "to_poi_id": "B0FFI3DJZT",
+                "from_name": "铁像寺水街",
+                "to_name": "桂溪生态公园西区",
+                "mode": "driving",
+                "transport_type": "驾车",
+                "distance_m": 1790.0,
+                "distance_km": 1.79,
+                "duration_minutes": 13,
+                "verified": true
+              }
+            ],
+            "route_summary": {
+              "original_straight_distance_km": 1.34,
+              "optimized_straight_distance_km": 1.34,
+              "actual_distance_km": 1.79,
+              "walking_distance_m": 0.0,
+              "travel_minutes": 13,
+              "route_count": 1,
+              "all_routes_verified": true,
+              "end_time": "14:28"
+            },
+            "route_warnings": []
+          },
+          {
+            "day": 3,
+            "date": "2027-05-12",
+            "theme": "自然与休闲",
+            "activities": [
+              {
+                "start_time": "09:00",
+                "end_time": "11:00",
+                "poi_id": "B0JDDUTR9Y",
+                "description": "沿着绿道骑行，享受悠闲时光。",
+                "transport": "从住宿地出发，待确认住宿位置",
+                "estimated_cost": 70.0,
+                "name": "天府绿道",
+                "address": "世纪城东路9号桂溪生态公园东区内(东侧)",
+                "location": "104.076812,30.562750",
+                "longitude": 104.076812,
+                "latitude": 30.56275,
+                "district": "武侯区",
+                "rating": 4.6
+              }
+            ],
+            "meal_suggestion": "杨醪糟",
+            "hotel_suggestion": "当天返程，无需住宿",
+            "meal_cost": 160.0,
+            "hotel_cost": 0.0,
+            "local_transport_cost": 90.0,
+            "daily_estimated_cost": 320.0,
+            "routes": [],
+            "route_summary": {
+              "original_straight_distance_km": 0.0,
+              "optimized_straight_distance_km": 0.0,
+              "actual_distance_km": 0.0,
+              "walking_distance_m": 0.0,
+              "travel_minutes": 0,
+              "route_count": 0,
+              "all_routes_verified": true,
+              "end_time": "11:00"
+            },
+            "route_warnings": []
+          }
+        ],
+        "weather": {
+          "city": "成都",
+          "available": false,
+          "report_time": "2026-12-17 16:03:08",
+          "forecast_count": 0,
+          "forecasts": []
+        },
+        "recommended_restaurants": [
+          {
+            "poi_id": "B0FFF542TU",
+            "name": "女儿食堂(文化街)",
+            "type": "餐饮服务;中餐厅;中餐厅",
+            "address": "文化街297号",
+            "city": "成都市",
+            "district": "金堂县",
+            "location": "104.439320,30.850989",
+            "longitude": 104.43932,
+            "latitude": 30.850989,
+            "rating": 4.2,
+            "cost": 16.0,
+            "tel": "028-63962263"
+          },
+          {
+            "poi_id": "B0J23R5O1U",
+            "name": "古堰张醪糟(江安路店)",
+            "type": "餐饮服务;中餐厅;中餐厅",
+            "address": "江安路与走马河街交叉口西20米",
+            "city": "成都市",
+            "district": "都江堰市",
+            "location": "103.624696,30.989260",
+            "longitude": 103.624696,
+            "latitude": 30.98926,
+            "rating": 4.4,
+            "cost": 25.0,
+            "tel": "18848397922"
+          },
+          {
+            "poi_id": "B0FFFPLU83",
+            "name": "杨醪糟",
+            "type": "餐饮服务;中餐厅;中餐厅",
+            "address": "安仁镇裕民街40号",
+            "city": "成都市",
+            "district": "大邑县",
+            "location": "103.618388,30.509679",
+            "longitude": 103.618388,
+            "latitude": 30.509679,
+            "rating": 4.0,
+            "cost": 16.0,
+            "tel": "18781902758"
+          },
+          {
+            "poi_id": "B0FFG7GE0M",
+            "name": "郑三炮名小吃(公馆老街店)",
+            "type": "餐饮服务;中餐厅;特色/地方风味餐厅",
+            "address": "安仁镇裕民街2527号(安仁戏院西门旁)",
+            "city": "成都市",
+            "district": "大邑县",
+            "location": "103.618723,30.509823",
+            "longitude": 103.618723,
+            "latitude": 30.509823,
+            "rating": 3.4,
+            "cost": 15.0,
+            "tel": "15528283600"
+          },
+          {
+            "poi_id": "B0L196GIIQ",
+            "name": "古堰张醪糟(建设路店)",
+            "type": "餐饮服务;中餐厅;中餐厅",
+            "address": "建设路与蒲阳路交叉口东北20米",
+            "city": "成都市",
+            "district": "都江堰市",
+            "location": "103.624725,30.999047",
+            "longitude": 103.624725,
+            "latitude": 30.999047,
+            "rating": 4.4,
+            "cost": 23.0,
+            "tel": "028-62171757"
+          }
+        ],
+        "recommended_hotels": [
+          {
+            "poi_id": "B001C8MH1V",
+            "name": "成都乐浮青年旅舍Nova Traveller's Lodge(Chengdu Nova Youth Hostel)",
+            "type": "住宿服务;旅馆招待所;青年旅舍",
+            "address": "太升北路10号(太升南路地铁站C口步行490米)",
+            "city": "成都市",
+            "district": "青羊区",
+            "location": "104.079744,30.668637",
+            "longitude": 104.079744,
+            "latitude": 30.668637,
+            "rating": 4.8,
+            "cost": null,
+            "tel": "028-86950016"
+          },
+          {
+            "poi_id": "B001C8RR9I",
+            "name": "POSHPACKER拖板鞋青年旅舍旅行民宿(成都太古里春熙路地铁站店)",
+            "type": "住宿服务;旅馆招待所;旅馆招待所",
+            "address": "东升街98号3楼(春熙路地铁站E2口步行350米)",
+            "city": "成都市",
+            "district": "锦江区",
+            "location": "104.078001,30.650365",
+            "longitude": 104.078001,
+            "latitude": 30.650365,
+            "rating": 4.5,
+            "cost": null,
+            "tel": "028-62500185"
+          },
+          {
+            "poi_id": "B001C7YOM7",
+            "name": "鑫锦酒店(宽窄巷子店)",
+            "type": "住宿服务;宾馆酒店;宾馆酒店",
+            "address": "同心路175号1层",
+            "city": "成都市",
+            "district": "青羊区",
+            "location": "104.057148,30.677414",
+            "longitude": 104.057148,
+            "latitude": 30.677414,
+            "rating": 4.8,
+            "cost": null,
+            "tel": "028-86255699"
+          },
+          {
+            "poi_id": "B0FFFZENDI",
+            "name": "威登酒店(春熙路店)",
+            "type": "住宿服务;宾馆酒店;宾馆酒店",
+            "address": "暑袜北二街89号",
+            "city": "成都市",
+            "district": "锦江区",
+            "location": "104.076615,30.660560",
+            "longitude": 104.076615,
+            "latitude": 30.66056,
+            "rating": 4.4,
+            "cost": null,
+            "tel": "028-86009555;028-86755555"
+          },
+          {
+            "poi_id": "B001C7UAFT",
+            "name": "POSHPACKER驴友记.蝉舍禅风小院(成都文殊院金牛万达广场店)",
+            "type": "住宿服务;旅馆招待所;旅馆招待所",
+            "address": "星辉西路任家湾23号(近金牛万达广场,文殊院附近)",
+            "city": "成都市",
+            "district": "金牛区",
+            "location": "104.073806,30.678897",
+            "longitude": 104.073806,
+            "latitude": 30.678897,
+            "rating": 4.6,
+            "cost": null,
+            "tel": "028-83222271"
+          }
+        ],
+        "budget_summary": {
+          "currency": "CNY",
+          "total_budget": 6000.0,
+          "activity_cost": 360.0,
+          "meal_cost": 540.0,
+          "hotel_cost": 650.0,
+          "local_transport_cost": 310.0,
+          "intercity_transport_cost": 0.0,
+          "estimated_total": 1860.0,
+          "remaining_budget": 4140.0,
+          "within_budget": true,
+          "price_type": "模型估算"
+        },
+        "knowledge_sources": [
+          {
+            "chunk_id": 16,
+            "filename": "成都老人旅行攻略.pdf",
+            "category": "老人旅行",
+            "page_number": 1,
+            "score": 0.7332,
+            "source": "成都/成都老人旅行攻略.pdf"
+          },
+          {
+            "chunk_id": 13,
+            "filename": "成都景点攻略.txt",
+            "category": "景点攻略",
+            "page_number": null,
+            "score": 0.730283,
+            "source": "成都/成都景点攻略.txt"
+          },
+          {
+            "chunk_id": 12,
+            "filename": "成都景点攻略.txt",
+            "category": "景点攻略",
+            "page_number": null,
+            "score": 0.716162,
+            "source": "成都/成都景点攻略.txt"
+          },
+          {
+            "chunk_id": 9,
+            "filename": "成都住宿攻略.docx",
+            "category": "住宿攻略",
+            "page_number": null,
+            "score": 0.708427,
+            "source": "成都/成都住宿攻略.docx"
+          },
+          {
+            "chunk_id": 11,
+            "filename": "成都景点攻略.txt",
+            "category": "景点攻略",
+            "page_number": null,
+            "score": 0.704768,
+            "source": "成都/成都景点攻略.txt"
+          }
+        ],
+        "tips": [
+          "成都的美食非常丰富，建议尝试当地特色小吃。",
+          "成都的公共交通便利，可以根据需要选择合适的出行方式。",
+          "在游览景点时，注意保持环境卫生，尊重当地文化。"
+        ],
+        "warnings": [
+          "出行日期暂无可用天气预报，建议临近出发时重新查询。"
+        ],
+        "route_verified": true,
+        "route_statistics": {
+          "total_routes": 2,
+          "verified_routes": 2,
+          "total_travel_minutes": 21,
+          "total_walking_distance_m": 0.0,
+          "total_distance_km": 3.86
+        },
+        "constraint_check": {
+          "passed": true,
+          "issue_count": 0,
+          "budget_passed": true,
+          "schedule_passed": true,
+          "issues": []
+        },
+        "optimization_history": [
+          {
+            "round": 1,
+            "estimated_total": 1860.0,
+            "within_budget": true,
+            "total_travel_minutes": 21,
+            "issue_count": 0,
+            "issues": [],
+            "passed": true
+          }
+        ],
+        "retry_count": 0
+      },
+      "warnings": [
+        "出行日期暂无可用天气预报，建议临近出发时重新查询。"
+      ],
+      "retry_count": 0,
+      "validation_result": {
+        "passed": true,
+        "issue_count": 0,
+        "budget_passed": true,
+        "schedule_passed": true,
+        "issues": []
+      },
+      "optimization_history": [
+        {
+          "round": 1,
+          "estimated_total": 1860.0,
+          "within_budget": true,
+          "total_travel_minutes": 21,
+          "issue_count": 0,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "trace": [
+        {
+          "node": "parse_requirements",
+          "status": "success",
+          "duration_ms": 7253.81,
+          "detail": "目的地：成都，天数：3，人数：2"
+        },
+        {
+          "node": "destination_research",
+          "status": "partial",
+          "duration_ms": 5688.31,
+          "detail": "获取10个景点，5家餐厅，5家酒店，5条知识库资料"
+        },
+        {
+          "node": "select_attractions",
+          "status": "success",
+          "duration_ms": 8815.4,
+          "detail": "从10个候选景点中筛选出6个景点"
+        },
+        {
+          "node": "generate_itinerary",
+          "status": "success",
+          "duration_ms": 31372.65,
+          "detail": "第1轮规划，生成3天行程"
+        },
+        {
+          "node": "validate_itinerary",
+          "status": "success",
+          "duration_ms": 0.14,
+          "detail": "预计费用1860.00元，预算6000.00元"
+        },
+        {
+          "node": "route_optimization",
+          "status": "success",
+          "duration_ms": 3379.04,
+          "detail": "核验路线2/2，累计交通耗时21分钟"
+        },
+        {
+          "node": "constraint_check",
+          "status": "success",
+          "duration_ms": 0.52,
+          "detail": "预算及时间约束检查通过"
+        },
+        {
+          "node": "save_plan",
+          "status": "success",
+          "duration_ms": 31.97,
+          "detail": "旅行需求ID：17，旅行方案ID：13"
+        }
+      ],
+      "total_duration_ms": 56554.39
+    },
+    "error": null,
+    "metrics": {
+      "expected_status": "completed",
+      "actual_status": "completed",
+      "status_matched": true,
+      "retry_count": 0,
+      "plan_id": 13,
+      "passed": false,
+      "quality": {
+        "passed": false,
+        "structure_valid": true,
+        "budget_valid": true,
+        "calculation_valid": true,
+        "time_valid": true,
+        "daily_count_valid": false,
+        "duplicate_count": 0,
+        "activity_count": 5,
+        "errors": [
+          "第3天要求2个景点，实际1个"
+        ],
+        "warnings": [
+          "双子塔夜景打卡点安排在17点以前，建议检查适宜游览时段"
+        ]
+      },
+      "destination_matched": true,
+      "travelers_matched": true
+    },
+    "duration_ms": 56576.65
+  },
+  {
+    "id": "G002",
+    "type": "planner",
+    "category": "低预算冲突",
+    "message": "我和女朋友计划2027年5月10日去成都玩4天3晚，两个人总预算只有100元，不包含往返交通，要求每晚入住舒适酒店，每天正常吃三餐。",
+    "expected": {
+      "status": "constraints_unmet",
+      "destination": "成都",
+      "days": 4,
+      "travelers": 2,
+      "total_budget": 100
+    },
+    "http_success": true,
+    "http_status": 200,
+    "response": {
+      "status": "constraints_unmet",
+      "user_id": 1,
+      "requirement_id": null,
+      "plan_id": null,
+      "message": "已达到最大重新规划次数，当前旅行草案仍存在未满足的约束，请调整预算或旅行需求。",
+      "requirements": {
+        "destination": "成都",
+        "departure_city": null,
+        "start_date": "2027-05-10",
+        "end_date": "2027-05-13",
+        "days": 4,
+        "travelers": 2,
+        "budget": 100.0,
+        "budget_type": "total",
+        "include_transport": false,
+        "preferences": [],
+        "travel_type": null,
+        "pace": "适中",
+        "daily_start_time": null,
+        "special_requirements": [
+          "每晚入住舒适酒店",
+          "每天正常吃三餐"
+        ]
+      },
+      "follow_up_questions": [],
+      "plan": {
+        "title": "成都4日旅行计划",
+        "destination": "成都",
+        "start_date": "2027-05-10",
+        "end_date": "2027-05-13",
+        "days": 4,
+        "travelers": 2,
+        "overview": "在成都享受4天的休闲旅行，探索当地公园和城市景观。",
+        "selection_reason": "根据用户需求，选择了多个公园和景点，包括交子公园、锦城公园、铁像寺水街、成都金融城双子塔、双子塔夜景打卡点、桂溪生态公园东区、大源中央公园、天府绿道、桂溪生态公园和桂溪生态公园西区。这些地点覆盖了风景名胜、公园和商务住宅等多种类型，适合不同兴趣的游客。同时，考虑到用户每晚入住舒适酒店和每天正常吃三餐的需求，这些地点附近都有便利的住宿和餐饮选择。",
+        "daily_plans": [
+          {
+            "day": 1,
+            "date": "2027-05-10",
+            "theme": "公园漫步",
+            "activities": [
+              {
+                "start_time": "09:00",
+                "end_time": "11:00",
+                "poi_id": "B0FFHUHA9B",
+                "description": "漫步交子公园，感受成都的历史与现代交融。",
+                "transport": "从住宿地出发，待确认住宿位置",
+                "estimated_cost": 0.0,
+                "name": "交子公园",
+                "address": "天府大道北段",
+                "location": "104.072828,30.582568",
+                "longitude": 104.072828,
+                "latitude": 30.582568,
+                "district": "武侯区",
+                "rating": 4.7
+              },
+              {
+                "start_time": "12:32",
+                "end_time": "14:32",
+                "poi_id": "B0FFG86UMF",
+                "description": "在锦城公园享受宁静的公园时光。",
+                "transport": "驾车，约17分钟",
+                "estimated_cost": 0.0,
+                "name": "锦城公园",
+                "address": "益州大道北段1666号",
+                "location": "104.052308,30.570449",
+                "longitude": 104.052308,
+                "latitude": 30.570449,
+                "district": "武侯区",
+                "rating": 4.6
+              }
+            ],
+            "meal_suggestion": "女儿食堂(文化街)",
+            "hotel_suggestion": "成都乐浮青年旅舍Nova Traveller's Lodge(Chengdu Nova Youth Hostel)",
+            "meal_cost": 50.0,
+            "hotel_cost": 100.0,
+            "local_transport_cost": 0.0,
+            "daily_estimated_cost": 150.0,
+            "routes": [
+              {
+                "from_poi_id": "B0FFHUHA9B",
+                "to_poi_id": "B0FFG86UMF",
+                "from_name": "交子公园",
+                "to_name": "锦城公园",
+                "mode": "driving",
+                "transport_type": "驾车",
+                "distance_m": 6182.0,
+                "distance_km": 6.18,
+                "duration_minutes": 17,
+                "verified": true
+              }
+            ],
+            "route_summary": {
+              "original_straight_distance_km": 2.38,
+              "optimized_straight_distance_km": 2.38,
+              "actual_distance_km": 6.18,
+              "walking_distance_m": 0.0,
+              "travel_minutes": 17,
+              "route_count": 1,
+              "all_routes_verified": true,
+              "end_time": "14:32"
+            },
+            "route_warnings": []
+          },
+          {
+            "day": 2,
+            "date": "2027-05-11",
+            "theme": "文化体验",
+            "activities": [
+              {
+                "start_time": "09:00",
+                "end_time": "11:00",
+                "poi_id": "B001C937OI",
+                "description": "游览铁像寺水街，感受古街文化。",
+                "transport": "从住宿地出发，待确认住宿位置",
+                "estimated_cost": 0.0,
+                "name": "铁像寺水街",
+                "address": "铁像寺路88号",
+                "location": "104.050038,30.557844",
+                "longitude": 104.050038,
+                "latitude": 30.557844,
+                "district": "武侯区",
+                "rating": 4.7
+              },
+              {
+                "start_time": "12:36",
+                "end_time": "14:36",
+                "poi_id": "B0J6RAP5S2",
+                "description": "欣赏成都金融城双子塔的独特设计。",
+                "transport": "驾车，约21分钟",
+                "estimated_cost": 0.0,
+                "name": "成都金融城双子塔",
+                "address": "高新区锦晖西一街55号(金融城地铁站出入口旁)",
+                "location": "104.064759,30.582588",
+                "longitude": 104.064759,
+                "latitude": 30.582588,
+                "district": "武侯区",
+                "rating": 4.7
+              }
+            ],
+            "meal_suggestion": "古堰张醪糟(江安路店)",
+            "hotel_suggestion": "POSHPACKER拖板鞋青年旅舍旅行民宿(成都太古里春熙路地铁站店)",
+            "meal_cost": 50.0,
+            "hotel_cost": 100.0,
+            "local_transport_cost": 0.0,
+            "daily_estimated_cost": 150.0,
+            "routes": [
+              {
+                "from_poi_id": "B001C937OI",
+                "to_poi_id": "B0J6RAP5S2",
+                "from_name": "铁像寺水街",
+                "to_name": "成都金融城双子塔",
+                "mode": "driving",
+                "transport_type": "驾车",
+                "distance_m": 4055.0,
+                "distance_km": 4.05,
+                "duration_minutes": 21,
+                "verified": true
+              }
+            ],
+            "route_summary": {
+              "original_straight_distance_km": 3.09,
+              "optimized_straight_distance_km": 3.09,
+              "actual_distance_km": 4.05,
+              "walking_distance_m": 0.0,
+              "travel_minutes": 21,
+              "route_count": 1,
+              "all_routes_verified": true,
+              "end_time": "14:36"
+            },
+            "route_warnings": []
+          },
+          {
+            "day": 3,
+            "date": "2027-05-12",
+            "theme": "城市夜景",
+            "activities": [
+              {
+                "start_time": "09:00",
+                "end_time": "11:00",
+                "poi_id": "B0K2D9EUZC",
+                "description": "在双子塔夜景打卡点拍摄成都夜景。",
+                "transport": "从住宿地出发，待确认住宿位置",
+                "estimated_cost": 0.0,
+                "name": "双子塔夜景打卡点",
+                "address": "交子大道与益州大道北段交叉口东40米",
+                "location": "104.060512,30.582369",
+                "longitude": 104.060512,
+                "latitude": 30.582369,
+                "district": "武侯区",
+                "rating": 4.7
+              },
+              {
+                "start_time": "12:29",
+                "end_time": "14:29",
+                "poi_id": "B0FFI3DJZT",
+                "description": "漫步桂溪生态公园西区，享受宁静的夜晚。",
+                "transport": "驾车，约14分钟",
+                "estimated_cost": 0.0,
+                "name": "桂溪生态公园西区",
+                "address": "天府一街桂溪生态公园(西侧)",
+                "location": "104.062735,30.562903",
+                "longitude": 104.062735,
+                "latitude": 30.562903,
+                "district": "武侯区",
+                "rating": 4.5
+              }
+            ],
+            "meal_suggestion": "杨醪糟",
+            "hotel_suggestion": "鑫锦酒店(宽窄巷子店)",
+            "meal_cost": 50.0,
+            "hotel_cost": 100.0,
+            "local_transport_cost": 0.0,
+            "daily_estimated_cost": 150.0,
+            "routes": [
+              {
+                "from_poi_id": "B0K2D9EUZC",
+                "to_poi_id": "B0FFI3DJZT",
+                "from_name": "双子塔夜景打卡点",
+                "to_name": "桂溪生态公园西区",
+                "mode": "driving",
+                "transport_type": "驾车",
+                "distance_m": 3633.0,
+                "distance_km": 3.63,
+                "duration_minutes": 14,
+                "verified": true
+              }
+            ],
+            "route_summary": {
+              "original_straight_distance_km": 2.17,
+              "optimized_straight_distance_km": 2.17,
+              "actual_distance_km": 3.63,
+              "walking_distance_m": 0.0,
+              "travel_minutes": 14,
+              "route_count": 1,
+              "all_routes_verified": true,
+              "end_time": "14:29"
+            },
+            "route_warnings": []
+          },
+          {
+            "day": 4,
+            "date": "2027-05-13",
+            "theme": "休闲结束",
+            "activities": [
+              {
+                "start_time": "09:00",
+                "end_time": "11:00",
+                "poi_id": "B001C8OPDK",
+                "description": "在大源中央公园放松身心。",
+                "transport": "从住宿地出发，待确认住宿位置",
+                "estimated_cost": 0.0,
+                "name": "大源中央公园",
+                "address": "成都高新区天府二街777号(大源地铁站D口旁)",
+                "location": "104.049182,30.549059",
+                "longitude": 104.049182,
+                "latitude": 30.549059,
+                "district": "武侯区",
+                "rating": 4.7
+              },
+              {
+                "start_time": "12:36",
+                "end_time": "14:36",
+                "poi_id": "B0JDDUTR9Y",
+                "description": "沿着天府绿道散步，享受自然风光。",
+                "transport": "驾车，约21分钟",
+                "estimated_cost": 0.0,
+                "name": "天府绿道",
+                "address": "世纪城东路9号桂溪生态公园东区内(东侧)",
+                "location": "104.076812,30.562750",
+                "longitude": 104.076812,
+                "latitude": 30.56275,
+                "district": "武侯区",
+                "rating": 4.6
+              }
+            ],
+            "meal_suggestion": "郑三炮名小吃(公馆老街店)",
+            "hotel_suggestion": "当天返程，无需住宿",
+            "meal_cost": 50.0,
+            "hotel_cost": 0.0,
+            "local_transport_cost": 0.0,
+            "daily_estimated_cost": 50.0,
+            "routes": [
+              {
+                "from_poi_id": "B001C8OPDK",
+                "to_poi_id": "B0JDDUTR9Y",
+                "from_name": "大源中央公园",
+                "to_name": "天府绿道",
+                "mode": "driving",
+                "transport_type": "驾车",
+                "distance_m": 8265.0,
+                "distance_km": 8.27,
+                "duration_minutes": 21,
+                "verified": true
+              }
+            ],
+            "route_summary": {
+              "original_straight_distance_km": 3.05,
+              "optimized_straight_distance_km": 3.05,
+              "actual_distance_km": 8.27,
+              "walking_distance_m": 0.0,
+              "travel_minutes": 21,
+              "route_count": 1,
+              "all_routes_verified": true,
+              "end_time": "14:36"
+            },
+            "route_warnings": []
+          }
+        ],
+        "weather": {
+          "city": "成都",
+          "available": false,
+          "report_time": "2026-12-17 16:03:08",
+          "forecast_count": 0,
+          "forecasts": []
+        },
+        "recommended_restaurants": [
+          {
+            "poi_id": "B0FFF542TU",
+            "name": "女儿食堂(文化街)",
+            "type": "餐饮服务;中餐厅;中餐厅",
+            "address": "文化街297号",
+            "city": "成都市",
+            "district": "金堂县",
+            "location": "104.439320,30.850989",
+            "longitude": 104.43932,
+            "latitude": 30.850989,
+            "rating": 4.2,
+            "cost": 16.0,
+            "tel": "028-63962263"
+          },
+          {
+            "poi_id": "B0J23R5O1U",
+            "name": "古堰张醪糟(江安路店)",
+            "type": "餐饮服务;中餐厅;中餐厅",
+            "address": "江安路与走马河街交叉口西20米",
+            "city": "成都市",
+            "district": "都江堰市",
+            "location": "103.624696,30.989260",
+            "longitude": 103.624696,
+            "latitude": 30.98926,
+            "rating": 4.4,
+            "cost": 25.0,
+            "tel": "18848397922"
+          },
+          {
+            "poi_id": "B0FFFPLU83",
+            "name": "杨醪糟",
+            "type": "餐饮服务;中餐厅;中餐厅",
+            "address": "安仁镇裕民街40号",
+            "city": "成都市",
+            "district": "大邑县",
+            "location": "103.618388,30.509679",
+            "longitude": 103.618388,
+            "latitude": 30.509679,
+            "rating": 4.0,
+            "cost": 16.0,
+            "tel": "18781902758"
+          },
+          {
+            "poi_id": "B0FFG7GE0M",
+            "name": "郑三炮名小吃(公馆老街店)",
+            "type": "餐饮服务;中餐厅;特色/地方风味餐厅",
+            "address": "安仁镇裕民街2527号(安仁戏院西门旁)",
+            "city": "成都市",
+            "district": "大邑县",
+            "location": "103.618723,30.509823",
+            "longitude": 103.618723,
+            "latitude": 30.509823,
+            "rating": 3.4,
+            "cost": 15.0,
+            "tel": "15528283600"
+          },
+          {
+            "poi_id": "B0L196GIIQ",
+            "name": "古堰张醪糟(建设路店)",
+            "type": "餐饮服务;中餐厅;中餐厅",
+            "address": "建设路与蒲阳路交叉口东北20米",
+            "city": "成都市",
+            "district": "都江堰市",
+            "location": "103.624725,30.999047",
+            "longitude": 103.624725,
+            "latitude": 30.999047,
+            "rating": 4.4,
+            "cost": 23.0,
+            "tel": "028-62171757"
+          }
+        ],
+        "recommended_hotels": [
+          {
+            "poi_id": "B001C8MH1V",
+            "name": "成都乐浮青年旅舍Nova Traveller's Lodge(Chengdu Nova Youth Hostel)",
+            "type": "住宿服务;旅馆招待所;青年旅舍",
+            "address": "太升北路10号(太升南路地铁站C口步行490米)",
+            "city": "成都市",
+            "district": "青羊区",
+            "location": "104.079744,30.668637",
+            "longitude": 104.079744,
+            "latitude": 30.668637,
+            "rating": 4.8,
+            "cost": null,
+            "tel": "028-86950016"
+          },
+          {
+            "poi_id": "B001C8RR9I",
+            "name": "POSHPACKER拖板鞋青年旅舍旅行民宿(成都太古里春熙路地铁站店)",
+            "type": "住宿服务;旅馆招待所;旅馆招待所",
+            "address": "东升街98号3楼(春熙路地铁站E2口步行350米)",
+            "city": "成都市",
+            "district": "锦江区",
+            "location": "104.078001,30.650365",
+            "longitude": 104.078001,
+            "latitude": 30.650365,
+            "rating": 4.5,
+            "cost": null,
+            "tel": "028-62500185"
+          },
+          {
+            "poi_id": "B001C7YOM7",
+            "name": "鑫锦酒店(宽窄巷子店)",
+            "type": "住宿服务;宾馆酒店;宾馆酒店",
+            "address": "同心路175号1层",
+            "city": "成都市",
+            "district": "青羊区",
+            "location": "104.057148,30.677414",
+            "longitude": 104.057148,
+            "latitude": 30.677414,
+            "rating": 4.8,
+            "cost": null,
+            "tel": "028-86255699"
+          },
+          {
+            "poi_id": "B0FFFZENDI",
+            "name": "威登酒店(春熙路店)",
+            "type": "住宿服务;宾馆酒店;宾馆酒店",
+            "address": "暑袜北二街89号",
+            "city": "成都市",
+            "district": "锦江区",
+            "location": "104.076615,30.660560",
+            "longitude": 104.076615,
+            "latitude": 30.66056,
+            "rating": 4.4,
+            "cost": null,
+            "tel": "028-86009555;028-86755555"
+          },
+          {
+            "poi_id": "B001C7UAFT",
+            "name": "POSHPACKER驴友记.蝉舍禅风小院(成都文殊院金牛万达广场店)",
+            "type": "住宿服务;旅馆招待所;旅馆招待所",
+            "address": "星辉西路任家湾23号(近金牛万达广场,文殊院附近)",
+            "city": "成都市",
+            "district": "金牛区",
+            "location": "104.073806,30.678897",
+            "longitude": 104.073806,
+            "latitude": 30.678897,
+            "rating": 4.6,
+            "cost": null,
+            "tel": "028-83222271"
+          }
+        ],
+        "budget_summary": {
+          "currency": "CNY",
+          "total_budget": 100.0,
+          "activity_cost": 0.0,
+          "meal_cost": 200.0,
+          "hotel_cost": 300.0,
+          "local_transport_cost": 0.0,
+          "intercity_transport_cost": 0.0,
+          "estimated_total": 500.0,
+          "remaining_budget": -400.0,
+          "within_budget": false,
+          "price_type": "模型估算"
+        },
+        "knowledge_sources": [
+          {
+            "chunk_id": 9,
+            "filename": "成都住宿攻略.docx",
+            "category": "住宿攻略",
+            "page_number": null,
+            "score": 0.732158,
+            "source": "成都/成都住宿攻略.docx"
+          },
+          {
+            "chunk_id": 10,
+            "filename": "成都住宿攻略.docx",
+            "category": "住宿攻略",
+            "page_number": null,
+            "score": 0.726032,
+            "source": "成都/成都住宿攻略.docx"
+          },
+          {
+            "chunk_id": 16,
+            "filename": "成都老人旅行攻略.pdf",
+            "category": "老人旅行",
+            "page_number": 1,
+            "score": 0.721581,
+            "source": "成都/成都老人旅行攻略.pdf"
+          },
+          {
+            "chunk_id": 12,
+            "filename": "成都景点攻略.txt",
+            "category": "景点攻略",
+            "page_number": null,
+            "score": 0.688536,
+            "source": "成都/成都景点攻略.txt"
+          },
+          {
+            "chunk_id": 13,
+            "filename": "成都景点攻略.txt",
+            "category": "景点攻略",
+            "page_number": null,
+            "score": 0.683958,
+            "source": "成都/成都景点攻略.txt"
+          }
+        ],
+        "tips": [
+          "成都的公共交通便利，可以选择地铁和公交出行。",
+          "建议穿着舒适的鞋子，因为部分景点可能需要步行。",
+          "成都的美食丰富，可以尝试当地特色小吃。"
+        ],
+        "warnings": [
+          "出行日期暂无可用天气预报，建议临近出发时重新查询。",
+          "当前方案预计超出预算400.00元，需要进一步优化。",
+          "当前预计费用为500.00元，超过预算400.00元"
+        ],
+        "route_verified": true,
+        "route_statistics": {
+          "total_routes": 4,
+          "verified_routes": 4,
+          "total_travel_minutes": 73,
+          "total_walking_distance_m": 0.0,
+          "total_distance_km": 22.13
+        },
+        "constraint_check": {
+          "passed": false,
+          "issue_count": 1,
+          "budget_passed": false,
+          "schedule_passed": true,
+          "issues": [
+            {
+              "code": "BUDGET_EXCEEDED",
+              "message": "当前预计费用为500.00元，超过预算400.00元",
+              "suggestion": "优先选择免费景点、优化住宿区域、减少不必要的交通及餐饮开支，不得通过虚构费用满足预算。"
+            }
+          ]
+        },
+        "optimization_history": [
+          {
+            "round": 1,
+            "estimated_total": 550.0,
+            "within_budget": false,
+            "total_travel_minutes": 62,
+            "issue_count": 1,
+            "issues": [
+              {
+                "code": "BUDGET_EXCEEDED",
+                "message": "当前预计费用为550.00元，超过预算450.00元",
+                "suggestion": "优先选择免费景点、优化住宿区域、减少不必要的交通及餐饮开支，不得通过虚构费用满足预算。"
+              }
+            ],
+            "passed": false
+          },
+          {
+            "round": 2,
+            "estimated_total": 500.0,
+            "within_budget": false,
+            "total_travel_minutes": 73,
+            "issue_count": 1,
+            "issues": [
+              {
+                "code": "BUDGET_EXCEEDED",
+                "message": "当前预计费用为500.00元，超过预算400.00元",
+                "suggestion": "优先选择免费景点、优化住宿区域、减少不必要的交通及餐饮开支，不得通过虚构费用满足预算。"
+              }
+            ],
+            "passed": false
+          },
+          {
+            "round": 3,
+            "estimated_total": 500.0,
+            "within_budget": false,
+            "total_travel_minutes": 73,
+            "issue_count": 1,
+            "issues": [
+              {
+                "code": "BUDGET_EXCEEDED",
+                "message": "当前预计费用为500.00元，超过预算400.00元",
+                "suggestion": "优先选择免费景点、优化住宿区域、减少不必要的交通及餐饮开支，不得通过虚构费用满足预算。"
+              }
+            ],
+            "passed": false
+          }
+        ],
+        "retry_count": 2,
+        "draft_only": true
+      },
+      "warnings": [
+        "出行日期暂无可用天气预报，建议临近出发时重新查询。",
+        "当前方案预计超出预算400.00元，需要进一步优化。",
+        "当前预计费用为500.00元，超过预算400.00元"
+      ],
+      "retry_count": 2,
+      "validation_result": {
+        "passed": false,
+        "issue_count": 1,
+        "budget_passed": false,
+        "schedule_passed": true,
+        "issues": [
+          {
+            "code": "BUDGET_EXCEEDED",
+            "message": "当前预计费用为500.00元，超过预算400.00元",
+            "suggestion": "优先选择免费景点、优化住宿区域、减少不必要的交通及餐饮开支，不得通过虚构费用满足预算。"
+          }
+        ]
+      },
+      "optimization_history": [
+        {
+          "round": 1,
+          "estimated_total": 550.0,
+          "within_budget": false,
+          "total_travel_minutes": 62,
+          "issue_count": 1,
+          "issues": [
+            {
+              "code": "BUDGET_EXCEEDED",
+              "message": "当前预计费用为550.00元，超过预算450.00元",
+              "suggestion": "优先选择免费景点、优化住宿区域、减少不必要的交通及餐饮开支，不得通过虚构费用满足预算。"
+            }
+          ],
+          "passed": false
+        },
+        {
+          "round": 2,
+          "estimated_total": 500.0,
+          "within_budget": false,
+          "total_travel_minutes": 73,
+          "issue_count": 1,
+          "issues": [
+            {
+              "code": "BUDGET_EXCEEDED",
+              "message": "当前预计费用为500.00元，超过预算400.00元",
+              "suggestion": "优先选择免费景点、优化住宿区域、减少不必要的交通及餐饮开支，不得通过虚构费用满足预算。"
+            }
+          ],
+          "passed": false
+        },
+        {
+          "round": 3,
+          "estimated_total": 500.0,
+          "within_budget": false,
+          "total_travel_minutes": 73,
+          "issue_count": 1,
+          "issues": [
+            {
+              "code": "BUDGET_EXCEEDED",
+              "message": "当前预计费用为500.00元，超过预算400.00元",
+              "suggestion": "优先选择免费景点、优化住宿区域、减少不必要的交通及餐饮开支，不得通过虚构费用满足预算。"
+            }
+          ],
+          "passed": false
+        }
+      ],
+      "trace": [
+        {
+          "node": "parse_requirements",
+          "status": "success",
+          "duration_ms": 7724.05,
+          "detail": "目的地：成都，天数：4，人数：2"
+        },
+        {
+          "node": "destination_research",
+          "status": "partial",
+          "duration_ms": 394.27,
+          "detail": "获取10个景点，5家餐厅，5家酒店，5条知识库资料"
+        },
+        {
+          "node": "select_attractions",
+          "status": "success",
+          "duration_ms": 9330.06,
+          "detail": "从10个候选景点中筛选出10个景点"
+        },
+        {
+          "node": "generate_itinerary",
+          "status": "success",
+          "duration_ms": 36187.97,
+          "detail": "第1轮规划，生成4天行程"
+        },
+        {
+          "node": "validate_itinerary",
+          "status": "partial",
+          "duration_ms": 0.08,
+          "detail": "预计费用550.00元，预算100.00元"
+        },
+        {
+          "node": "route_optimization",
+          "status": "success",
+          "duration_ms": 2915.86,
+          "detail": "核验路线4/4，累计交通耗时62分钟"
+        },
+        {
+          "node": "constraint_check",
+          "status": "partial",
+          "duration_ms": 0.52,
+          "detail": "发现1项未满足的约束"
+        },
+        {
+          "node": "reflection",
+          "status": "success",
+          "duration_ms": 0.23,
+          "detail": "生成优化反馈，准备第1次重新规划"
+        },
+        {
+          "node": "generate_itinerary",
+          "status": "success",
+          "duration_ms": 39797.32,
+          "detail": "第2轮规划，生成4天行程"
+        },
+        {
+          "node": "validate_itinerary",
+          "status": "partial",
+          "duration_ms": 0.07,
+          "detail": "预计费用500.00元，预算100.00元"
+        },
+        {
+          "node": "route_optimization",
+          "status": "success",
+          "duration_ms": 2301.04,
+          "detail": "核验路线4/4，累计交通耗时73分钟"
+        },
+        {
+          "node": "constraint_check",
+          "status": "partial",
+          "duration_ms": 0.48,
+          "detail": "发现1项未满足的约束"
+        },
+        {
+          "node": "reflection",
+          "status": "success",
+          "duration_ms": 0.25,
+          "detail": "生成优化反馈，准备第2次重新规划"
+        },
+        {
+          "node": "generate_itinerary",
+          "status": "success",
+          "duration_ms": 36178.64,
+          "detail": "第3轮规划，生成4天行程"
+        },
+        {
+          "node": "validate_itinerary",
+          "status": "partial",
+          "duration_ms": 0.07,
+          "detail": "预计费用500.00元，预算100.00元"
+        },
+        {
+          "node": "route_optimization",
+          "status": "success",
+          "duration_ms": 0.67,
+          "detail": "核验路线4/4，累计交通耗时73分钟"
+        },
+        {
+          "node": "constraint_check",
+          "status": "partial",
+          "duration_ms": 0.45,
+          "detail": "发现1项未满足的约束"
+        },
+        {
+          "node": "constraints_unmet",
+          "status": "failed",
+          "duration_ms": 0.31,
+          "detail": "仍有1项约束未满足"
+        }
+      ],
+      "total_duration_ms": 134849.53
+    },
+    "error": null,
+    "metrics": {
+      "expected_status": "constraints_unmet",
+      "actual_status": "constraints_unmet",
+      "status_matched": true,
+      "retry_count": 2,
+      "plan_id": null,
+      "passed": true,
+      "quality": {
+        "passed": false,
+        "structure_valid": true,
+        "budget_valid": false,
+        "calculation_valid": true,
+        "time_valid": true,
+        "daily_count_valid": null,
+        "duplicate_count": 0,
+        "activity_count": 8,
+        "errors": [
+          "预计超出预算400.00元"
+        ],
+        "warnings": [
+          "双子塔夜景打卡点安排在17点以前，建议检查适宜游览时段"
+        ]
+      }
+    },
+    "duration_ms": 134858.75
+  },
+  {
+    "id": "G003",
+    "type": "planner",
+    "category": "信息不完整",
+    "message": "我想去云南旅游。",
+    "expected": {
+      "status": "need_clarification"
+    },
+    "http_success": true,
+    "http_status": 200,
+    "response": {
+      "status": "need_clarification",
+      "user_id": 1,
+      "requirement_id": null,
+      "plan_id": null,
+      "message": "为了生成旅行方案，请补充以下信息：",
+      "requirements": {
+        "destination": "云南",
+        "departure_city": null,
+        "start_date": null,
+        "end_date": null,
+        "days": null,
+        "travelers": null,
+        "budget": null,
+        "budget_type": null,
+        "include_transport": null,
+        "preferences": [],
+        "travel_type": null,
+        "pace": null,
+        "daily_start_time": null,
+        "special_requirements": []
+      },
+      "follow_up_questions": [
+        "您计划哪一天出发？",
+        "您计划游玩多少天？",
+        "请问一共有几个人出行？",
+        "您的旅行预算是多少元？",
+        "您提供的预算是所有人的总预算还是人均预算？",
+        "预算是否包含往返机票或高铁等大交通费用？"
+      ],
+      "plan": null,
+      "warnings": [],
+      "retry_count": 0,
+      "validation_result": null,
+      "optimization_history": [],
+      "trace": [
+        {
+          "node": "parse_requirements",
+          "status": "success",
+          "duration_ms": 6057.77,
+          "detail": "目的地：云南，天数：None，人数：None"
+        },
+        {
+          "node": "clarification",
+          "status": "success",
+          "duration_ms": 0.0,
+          "detail": "需要补充6项信息"
+        }
+      ],
+      "total_duration_ms": 6059.93
+    },
+    "error": null,
+    "metrics": {
+      "expected_status": "need_clarification",
+      "actual_status": "need_clarification",
+      "status_matched": true,
+      "retry_count": 0,
+      "plan_id": null,
+      "passed": true
+    },
+    "duration_ms": 6066.87
+  },
+  {
+    "id": "G004",
+    "type": "planner",
+    "category": "独自休闲旅行",
+    "message": "我一个人计划2027年4月10日去深圳旅游2天1晚，总预算3000元，不包含往返交通，喜欢城市景观和海边风景，每天上午10点以后出发。",
+    "expected": {
+      "status": "completed",
+      "destination": "深圳",
+      "days": 2,
+      "travelers": 1,
+      "total_budget": 3000,
+      "daily_start_time": "10:00"
+    },
+    "http_success": true,
+    "http_status": 200,
+    "response": {
+      "status": "completed",
+      "user_id": 1,
+      "requirement_id": 18,
+      "plan_id": 14,
+      "message": "旅行方案草案生成并保存成功",
+      "requirements": {
+        "destination": "深圳",
+        "departure_city": null,
+        "start_date": "2027-04-10",
+        "end_date": "2027-04-11",
+        "days": 2,
+        "travelers": 1,
+        "budget": 3000.0,
+        "budget_type": "total",
+        "include_transport": false,
+        "preferences": [
+          "城市景观",
+          "海边风景"
+        ],
+        "travel_type": null,
+        "pace": null,
+        "daily_start_time": "10:00",
+        "special_requirements": []
+      },
+      "follow_up_questions": [],
+      "plan": {
+        "title": "深圳2日轻松旅行行程",
+        "destination": "深圳",
+        "start_date": "2027-04-10",
+        "end_date": "2027-04-11",
+        "days": 2,
+        "travelers": 1,
+        "overview": "深圳2日轻松旅行，体验城市景观与海边风景。",
+        "selection_reason": "根据用户对城市景观和海边风景的兴趣偏好，选择了莲花山公园、市民广场、深圳博物馆新馆和深圳中心公园作为推荐的景点。这些景点均位于福田区，适合一日游，且预算在3000元内。",
+        "daily_plans": [
+          {
+            "day": 1,
+            "date": "2027-04-10",
+            "theme": "城市景观探索",
+            "activities": [
+              {
+                "start_time": "10:00",
+                "end_time": "12:00",
+                "poi_id": "B02F306L5G",
+                "description": "深圳标志性公园，俯瞰城市美景。",
+                "transport": "从住宿地出发，待确认住宿位置",
+                "estimated_cost": 50.0,
+                "name": "莲花山公园",
+                "address": "红荔路6030号",
+                "location": "114.058673,22.553594",
+                "longitude": 114.058673,
+                "latitude": 22.553594,
+                "district": "福田区",
+                "rating": 4.8
+              },
+              {
+                "start_time": "13:31",
+                "end_time": "15:31",
+                "poi_id": "B02F37UAJD",
+                "description": "深圳市中心广场，感受城市活力。",
+                "transport": "驾车，约16分钟",
+                "estimated_cost": 30.0,
+                "name": "市民广场",
+                "address": "福中三路",
+                "location": "114.059610,22.541525",
+                "longitude": 114.05961,
+                "latitude": 22.541525,
+                "district": "福田区",
+                "rating": 4.7
+              }
+            ],
+            "meal_suggestion": "8号渔家海鲜餐厅·当地人特色菜(西涌美食地标店)",
+            "hotel_suggestion": "深圳民丰公寓",
+            "meal_cost": 150.0,
+            "hotel_cost": 200.0,
+            "local_transport_cost": 50.0,
+            "daily_estimated_cost": 480.0,
+            "routes": [
+              {
+                "from_poi_id": "B02F306L5G",
+                "to_poi_id": "B02F37UAJD",
+                "from_name": "莲花山公园",
+                "to_name": "市民广场",
+                "mode": "driving",
+                "transport_type": "驾车",
+                "distance_m": 3332.0,
+                "distance_km": 3.33,
+                "duration_minutes": 16,
+                "verified": true
+              }
+            ],
+            "route_summary": {
+              "original_straight_distance_km": 1.35,
+              "optimized_straight_distance_km": 1.35,
+              "actual_distance_km": 3.33,
+              "walking_distance_m": 0.0,
+              "travel_minutes": 16,
+              "route_count": 1,
+              "all_routes_verified": true,
+              "end_time": "15:31"
+            },
+            "route_warnings": []
+          },
+          {
+            "day": 2,
+            "date": "2027-04-11",
+            "theme": "海边风景漫步",
+            "activities": [
+              {
+                "start_time": "10:00",
+                "end_time": "12:00",
+                "poi_id": "B02F3009FA",
+                "description": "市中心公园，享受悠闲时光。",
+                "transport": "从住宿地出发，待确认住宿位置",
+                "estimated_cost": 0.0,
+                "name": "深圳中心公园",
+                "address": "振华西路1号",
+                "location": "114.079473,22.542341",
+                "longitude": 114.079473,
+                "latitude": 22.542341,
+                "district": "福田区",
+                "rating": 4.7
+              }
+            ],
+            "meal_suggestion": "固戍山庄餐厅(宝源路店)",
+            "hotel_suggestion": "当天返程，无需住宿",
+            "meal_cost": 100.0,
+            "hotel_cost": 0.0,
+            "local_transport_cost": 30.0,
+            "daily_estimated_cost": 130.0,
+            "routes": [],
+            "route_summary": {
+              "original_straight_distance_km": 0.0,
+              "optimized_straight_distance_km": 0.0,
+              "actual_distance_km": 0.0,
+              "walking_distance_m": 0.0,
+              "travel_minutes": 0,
+              "route_count": 0,
+              "all_routes_verified": true,
+              "end_time": "12:00"
+            },
+            "route_warnings": []
+          }
+        ],
+        "weather": {
+          "city": "深圳",
+          "available": false,
+          "report_time": "2026-12-17 16:00:18",
+          "forecast_count": 0,
+          "forecasts": []
+        },
+        "recommended_restaurants": [
+          {
+            "poi_id": "B0LR06KKIY",
+            "name": "8号渔家海鲜餐厅·当地人特色菜(西涌美食地标店)",
+            "type": "餐饮服务;中餐厅;海鲜酒楼",
+            "address": "新屋义务森林消防队东南侧60米",
+            "city": "深圳市",
+            "district": "龙岗区",
+            "location": "114.545722,22.486863",
+            "longitude": 114.545722,
+            "latitude": 22.486863,
+            "rating": 4.3,
+            "cost": 39.0,
+            "tel": "13316591317"
+          },
+          {
+            "poi_id": "B02F38J4QI",
+            "name": "固戍山庄餐厅(宝源路店)",
+            "type": "餐饮服务;中餐厅;中餐厅",
+            "address": null,
+            "city": "深圳市",
+            "district": "宝安区",
+            "location": "113.847075,22.581825",
+            "longitude": 113.847075,
+            "latitude": 22.581825,
+            "rating": 4.6,
+            "cost": 134.0,
+            "tel": "0755-27448288"
+          },
+          {
+            "poi_id": "B0MAC4UR14",
+            "name": "新海景·团建聚餐·当地特色菜·海鲜餐厅",
+            "type": "餐饮服务;中餐厅;海鲜酒楼",
+            "address": "湖龙一巷与湖龙北路交叉口西南60米",
+            "city": "深圳市",
+            "district": "龙岗区",
+            "location": "114.425075,22.602575",
+            "longitude": 114.425075,
+            "latitude": 22.602575,
+            "rating": 3.8,
+            "cost": 46.0,
+            "tel": null
+          },
+          {
+            "poi_id": "B0IRVSRH6Q",
+            "name": "回雁楼·湘潭土菜(龙华店)",
+            "type": "餐饮服务;中餐厅;中餐厅",
+            "address": "清泉路良基智汇184号",
+            "city": "深圳市",
+            "district": "龙华区",
+            "location": "114.028778,22.671394",
+            "longitude": 114.028778,
+            "latitude": 22.671394,
+            "rating": 4.6,
+            "cost": 55.0,
+            "tel": "0755-27748831;15302620230"
+          }
+        ],
+        "recommended_hotels": [
+          {
+            "poi_id": "B0FFHH449P",
+            "name": "深圳民丰公寓",
+            "type": "住宿服务;旅馆招待所;旅馆招待所",
+            "address": "民治街道白石龙老村36栋",
+            "city": "深圳市",
+            "district": "龙华区",
+            "location": "114.035269,22.604474",
+            "longitude": 114.035269,
+            "latitude": 22.604474,
+            "rating": 2.8,
+            "cost": null,
+            "tel": "0755-23059986"
+          },
+          {
+            "poi_id": "B0MA6AKP64",
+            "name": "锦瑞·高奢青年旅舍",
+            "type": "住宿服务;宾馆酒店;经济型连锁酒店",
+            "address": "马田街道禾湾社区松白路4919号中粮云景广场5栋806",
+            "city": "深圳市",
+            "district": "光明区",
+            "location": "113.889175,22.776875",
+            "longitude": 113.889175,
+            "latitude": 22.776875,
+            "rating": 4.8,
+            "cost": null,
+            "tel": "13168042169"
+          },
+          {
+            "poi_id": "B0MBSBDPSR",
+            "name": "星屿青年旅舍(南油地铁站店)",
+            "type": "住宿服务;宾馆酒店;经济型连锁酒店",
+            "address": "登良路18号龙城花园6栋202室",
+            "city": "深圳市",
+            "district": "南山区",
+            "location": "113.928275,22.511025",
+            "longitude": 113.928275,
+            "latitude": 22.511025,
+            "rating": 4.4,
+            "cost": null,
+            "tel": "18922836956"
+          },
+          {
+            "poi_id": "B02F38IP4N",
+            "name": "7天酒店(龙南路店)",
+            "type": "住宿服务;宾馆酒店;经济型连锁酒店",
+            "address": "桥东街16号永业大厦1、9-16层",
+            "city": "深圳市",
+            "district": "龙岗区",
+            "location": "114.283483,22.727787",
+            "longitude": 114.283483,
+            "latitude": 22.727787,
+            "rating": 4.5,
+            "cost": null,
+            "tel": "0755-28677777"
+          },
+          {
+            "poi_id": "B0FFF36ENS",
+            "name": "深圳平价住宿",
+            "type": "住宿服务;旅馆招待所;旅馆招待所",
+            "address": "大浪街道华昌路金盈新村11栋平价旅馆",
+            "city": "深圳市",
+            "district": "龙华区",
+            "location": "114.001872,22.673362",
+            "longitude": 114.001872,
+            "latitude": 22.673362,
+            "rating": 4.6,
+            "cost": null,
+            "tel": "18926073312"
+          }
+        ],
+        "budget_summary": {
+          "currency": "CNY",
+          "total_budget": 3000.0,
+          "activity_cost": 80.0,
+          "meal_cost": 250.0,
+          "hotel_cost": 200.0,
+          "local_transport_cost": 80.0,
+          "intercity_transport_cost": 0.0,
+          "estimated_total": 610.0,
+          "remaining_budget": 2390.0,
+          "within_budget": true,
+          "price_type": "模型估算"
+        },
+        "knowledge_sources": [],
+        "tips": [],
+        "warnings": [
+          "出行日期暂无可用天气预报，建议临近出发时重新查询。",
+          "当前城市暂无可用的旅游知识库资料。"
+        ],
+        "route_verified": true,
+        "route_statistics": {
+          "total_routes": 1,
+          "verified_routes": 1,
+          "total_travel_minutes": 16,
+          "total_walking_distance_m": 0.0,
+          "total_distance_km": 3.33
+        },
+        "constraint_check": {
+          "passed": true,
+          "issue_count": 0,
+          "budget_passed": true,
+          "schedule_passed": true,
+          "issues": []
+        },
+        "optimization_history": [
+          {
+            "round": 1,
+            "estimated_total": 610.0,
+            "within_budget": true,
+            "total_travel_minutes": 16,
+            "issue_count": 0,
+            "issues": [],
+            "passed": true
+          }
+        ],
+        "retry_count": 0
+      },
+      "warnings": [
+        "出行日期暂无可用天气预报，建议临近出发时重新查询。",
+        "当前城市暂无可用的旅游知识库资料。"
+      ],
+      "retry_count": 0,
+      "validation_result": {
+        "passed": true,
+        "issue_count": 0,
+        "budget_passed": true,
+        "schedule_passed": true,
+        "issues": []
+      },
+      "optimization_history": [
+        {
+          "round": 1,
+          "estimated_total": 610.0,
+          "within_budget": true,
+          "total_travel_minutes": 16,
+          "issue_count": 0,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "trace": [
+        {
+          "node": "parse_requirements",
+          "status": "success",
+          "duration_ms": 6557.55,
+          "detail": "目的地：深圳，天数：2，人数：1"
+        },
+        {
+          "node": "destination_research",
+          "status": "partial",
+          "duration_ms": 2149.96,
+          "detail": "获取10个景点，4家餐厅，5家酒店，0条知识库资料"
+        },
+        {
+          "node": "select_attractions",
+          "status": "success",
+          "duration_ms": 8724.77,
+          "detail": "从10个候选景点中筛选出4个景点"
+        },
+        {
+          "node": "generate_itinerary",
+          "status": "success",
+          "duration_ms": 20997.05,
+          "detail": "第1轮规划，生成2天行程"
+        },
+        {
+          "node": "validate_itinerary",
+          "status": "success",
+          "duration_ms": 0.05,
+          "detail": "预计费用610.00元，预算3000.00元"
+        },
+        {
+          "node": "route_optimization",
+          "status": "success",
+          "duration_ms": 1545.69,
+          "detail": "核验路线1/1，累计交通耗时16分钟"
+        },
+        {
+          "node": "constraint_check",
+          "status": "success",
+          "duration_ms": 0.48,
+          "detail": "预算及时间约束检查通过"
+        },
+        {
+          "node": "save_plan",
+          "status": "success",
+          "duration_ms": 27.27,
+          "detail": "旅行需求ID：18，旅行方案ID：14"
+        }
+      ],
+      "total_duration_ms": 40011.1
+    },
+    "error": null,
+    "metrics": {
+      "expected_status": "completed",
+      "actual_status": "completed",
+      "status_matched": true,
+      "retry_count": 0,
+      "plan_id": 14,
+      "passed": true,
+      "quality": {
+        "passed": true,
+        "structure_valid": true,
+        "budget_valid": true,
+        "calculation_valid": true,
+        "time_valid": true,
+        "daily_count_valid": null,
+        "duplicate_count": 0,
+        "activity_count": 3,
+        "errors": [],
+        "warnings": []
+      },
+      "destination_matched": true,
+      "travelers_matched": true
+    },
+    "duration_ms": 40017.23
+  }
+]
